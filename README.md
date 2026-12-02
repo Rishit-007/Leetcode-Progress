@@ -12,6 +12,7 @@
 | [0283-move-zeroes](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0283-move-zeroes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0704-binary-search) |
 | [0905-sort-array-by-parity](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0905-sort-array-by-parity) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -49,6 +50,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0682-baseball-game) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2073-time-needed-to-buy-tickets) |
@@ -128,6 +130,7 @@
 | [0020-valid-parentheses](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0232-implement-queue-using-stacks) |
+| [0682-baseball-game](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0682-baseball-game) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
