@@ -14,6 +14,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0704-binary-search) |
 | [0905-sort-array-by-parity](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0905-sort-array-by-parity) |
+| [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1652-defuse-the-bomb](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1652-defuse-the-bomb) |
@@ -105,6 +106,7 @@
 | [0203-remove-linked-list-elements](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0876-middle-of-the-linked-list) |
+| [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -115,6 +117,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0020-valid-parentheses) |
 | [0232-implement-queue-using-stacks](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0232-implement-queue-using-stacks) |
+| [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -144,4 +147,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0141-linked-list-cycle) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
 <!---LeetCode Topics End-->
