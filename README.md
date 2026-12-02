@@ -18,6 +18,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1652-defuse-the-bomb](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1652-defuse-the-bomb) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [3477-fruits-into-baskets-ii](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3477-fruits-into-baskets-ii) |
 ## Binary Search
 |  |
@@ -45,6 +46,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [3477-fruits-into-baskets-ii](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3477-fruits-into-baskets-ii) |
 | [3813-vowel-consonant-score](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3813-vowel-consonant-score) |
 ## Ordered Set
@@ -119,6 +121,7 @@
 | [0225-implement-stack-using-queues](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0232-implement-queue-using-stacks) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -142,6 +145,7 @@
 | [0225-implement-stack-using-queues](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0933-number-of-recent-calls) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Data Stream
 |  |
 | ------- |
