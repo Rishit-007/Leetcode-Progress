@@ -7,6 +7,7 @@
 | [0011-container-with-most-water](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0033-search-in-rotated-sorted-array) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0283-move-zeroes) |
@@ -82,6 +83,7 @@
 ## Math
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0628-maximum-product-of-three-numbers](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0628-maximum-product-of-three-numbers) |
 ## Two Pointers
 |  |
@@ -138,6 +140,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0232-implement-queue-using-stacks) |
