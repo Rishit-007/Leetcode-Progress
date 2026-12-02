@@ -47,10 +47,12 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Counting Sort
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -69,6 +71,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0020-valid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0345-reverse-vowels-of-a-string) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
@@ -90,4 +93,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0020-valid-parentheses) |
+## Sliding Window
+|  |
+| ------- |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 <!---LeetCode Topics End-->
