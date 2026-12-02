@@ -19,6 +19,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1652-defuse-the-bomb](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1652-defuse-the-bomb) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2073-time-needed-to-buy-tickets](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2073-time-needed-to-buy-tickets) |
 | [3477-fruits-into-baskets-ii](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3477-fruits-into-baskets-ii) |
 ## Binary Search
 |  |
@@ -47,6 +48,7 @@
 |  |
 | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2073-time-needed-to-buy-tickets](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2073-time-needed-to-buy-tickets) |
 | [3477-fruits-into-baskets-ii](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3477-fruits-into-baskets-ii) |
 | [3813-vowel-consonant-score](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3813-vowel-consonant-score) |
 ## Ordered Set
@@ -146,6 +148,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2073-time-needed-to-buy-tickets](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
 | ------- |
