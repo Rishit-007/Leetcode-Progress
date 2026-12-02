@@ -12,6 +12,7 @@
 | [0283-move-zeroes](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0283-move-zeroes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0643-maximum-average-subarray-i) |
+| [0905-sort-array-by-parity](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0905-sort-array-by-parity) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1652-defuse-the-bomb](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1652-defuse-the-bomb) |
@@ -27,6 +28,7 @@
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0628-maximum-product-of-three-numbers) |
+| [0905-sort-array-by-parity](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0905-sort-array-by-parity) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Heap (Priority Queue)
@@ -70,6 +72,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0567-permutation-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0876-middle-of-the-linked-list) |
+| [0905-sort-array-by-parity](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0905-sort-array-by-parity) |
 | [1768-merge-strings-alternately](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
