@@ -103,6 +103,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0905-sort-array-by-parity) |
 | [1768-merge-strings-alternately](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1768-merge-strings-alternately) |
+| [2000-reverse-prefix-of-word](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2000-reverse-prefix-of-word) |
 ## String
 |  |
 | ------- |
@@ -117,6 +118,7 @@
 | [1544-make-the-string-great](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1544-make-the-string-great) |
 | [1768-merge-strings-alternately](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2000-reverse-prefix-of-word](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2390-removing-stars-from-a-string) |
 | [3813-vowel-consonant-score](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3813-vowel-consonant-score) |
 ## Greedy
@@ -162,6 +164,7 @@
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1544-make-the-string-great) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2000-reverse-prefix-of-word](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
 |  |
