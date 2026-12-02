@@ -49,6 +49,7 @@
 | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2073-time-needed-to-buy-tickets) |
+| [2390-removing-stars-from-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2390-removing-stars-from-a-string) |
 | [3477-fruits-into-baskets-ii](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3477-fruits-into-baskets-ii) |
 | [3813-vowel-consonant-score](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3813-vowel-consonant-score) |
 ## Ordered Set
@@ -96,6 +97,7 @@
 | [0567-permutation-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0567-permutation-in-string) |
 | [1768-merge-strings-alternately](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2390-removing-stars-from-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2390-removing-stars-from-a-string) |
 | [3813-vowel-consonant-score](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3813-vowel-consonant-score) |
 ## Greedy
 |  |
@@ -124,6 +126,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0232-implement-queue-using-stacks) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2390-removing-stars-from-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
 |  |
 | ------- |
