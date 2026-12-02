@@ -51,6 +51,7 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0844-backspace-string-compare) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/PsychSensei/Leetcode-Progress/tree/master/2073-time-needed-to-buy-tickets) |
@@ -90,6 +91,7 @@
 | [0344-reverse-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0567-permutation-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0905-sort-array-by-parity) |
 | [1768-merge-strings-alternately](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1768-merge-strings-alternately) |
@@ -100,6 +102,7 @@
 | [0344-reverse-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0567-permutation-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1768-merge-strings-alternately](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -131,6 +134,7 @@
 | [0225-implement-stack-using-queues](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0232-implement-queue-using-stacks) |
 | [0682-baseball-game](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0844-backspace-string-compare) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1700-number-of-students-unable-to-eat-lunch) |
