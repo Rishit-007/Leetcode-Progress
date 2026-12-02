@@ -15,6 +15,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0739-daily-temperatures) |
 | [0905-sort-array-by-parity](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0905-sort-array-by-parity) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
@@ -139,6 +140,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0844-backspace-string-compare) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1021-remove-outermost-parentheses) |
@@ -185,5 +187,6 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
 <!---LeetCode Topics End-->
