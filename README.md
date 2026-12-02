@@ -70,12 +70,14 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0567-permutation-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0876-middle-of-the-linked-list) |
+| [1768-merge-strings-alternately](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0020-valid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0567-permutation-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0567-permutation-in-string) |
+| [1768-merge-strings-alternately](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Greedy
 |  |
