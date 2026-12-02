@@ -43,6 +43,7 @@
 |  |
 | ------- |
 | [3477-fruits-into-baskets-ii](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3477-fruits-into-baskets-ii) |
+| [3813-vowel-consonant-score](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3813-vowel-consonant-score) |
 ## Ordered Set
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 | [0567-permutation-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0567-permutation-in-string) |
 | [1768-merge-strings-alternately](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3813-vowel-consonant-score](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3813-vowel-consonant-score) |
 ## Greedy
 |  |
 | ------- |
