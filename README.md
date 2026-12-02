@@ -10,6 +10,7 @@
 | [0162-find-peak-element](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0283-move-zeroes) |
+| [0496-next-greater-element-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0496-next-greater-element-i) |
 | [0628-maximum-product-of-three-numbers](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0682-baseball-game) |
@@ -67,6 +68,7 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0160-intersection-of-two-linked-lists) |
+| [0496-next-greater-element-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0567-permutation-in-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -135,6 +137,7 @@
 | [0020-valid-parentheses](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0232-implement-queue-using-stacks) |
+| [0496-next-greater-element-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0844-backspace-string-compare) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
@@ -181,5 +184,6 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0496-next-greater-element-i) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1019-next-greater-node-in-linked-list) |
 <!---LeetCode Topics End-->
