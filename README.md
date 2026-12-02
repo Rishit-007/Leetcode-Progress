@@ -13,6 +13,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/PsychSensei/Leetcode-Progress/tree/master/0628-maximum-product-of-three-numbers) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1652-defuse-the-bomb](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1652-defuse-the-bomb) |
 | [3477-fruits-into-baskets-ii](https://github.com/PsychSensei/Leetcode-Progress/tree/master/3477-fruits-into-baskets-ii) |
 ## Binary Search
 |  |
@@ -96,5 +97,6 @@
 ## Sliding Window
 |  |
 | ------- |
+| [1652-defuse-the-bomb](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1652-defuse-the-bomb) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/PsychSensei/Leetcode-Progress/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 <!---LeetCode Topics End-->
